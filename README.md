@@ -24,7 +24,7 @@ O projeto consiste no desenvolvimento de um portfólio pessoal, integrando tecno
 
 O projeto utiliza diferentes tecnologias para o desenvolvimento de suas aplicações e serviços.
 
-### Front-end
+### 🎨 Front-end
 - Angular
 - React
 - Vite
@@ -33,17 +33,17 @@ O projeto utiliza diferentes tecnologias para o desenvolvimento de suas aplicaç
 - JavaScript
 - TypeScript
 
-### Back-end
+### ⚙️ Back-end
 - Node.js
 - Express
 - PHP
 
-### Banco de Dados
+### 🗄️ Banco de Dados
 - MariaDB
 - SQL
 - PDO
 
-### Ferramentas
+### 🔧 Ferramentas
 - Visual Studio Code
 - Git e GitHub
 - GitHub Codespaces
@@ -56,25 +56,29 @@ O projeto utiliza diferentes tecnologias para o desenvolvimento de suas aplicaç
 ```text
 portfolio-angular/
 │
-├── portfolio-angular/       # Aplicação Front-end em Angular
-│
-├── portfolio-react/         # Versão do portfólio em React + Vite
+├── api/                     # Endpoints legados em PHP
+│   ├── projetos.php
+│   └── tecnologias.php
 │
 ├── api-node/                # API Back-end em Node.js
 │   ├── server.js
 │   └── db.js
 │
-├── api/                     # Endpoints legados em PHP
-│   ├── projetos.php
-│   └── tecnologias.php
+├── docs/                    # Arquivos do site publicado
+│
+├── portfolio-angular/       # Aplicação Front-end em Angular
+│
+├── portfolio-react/         # Aplicação Front-end em React + Vite
 │
 ├── sql/                     # Scripts do banco de dados
 │   ├── setup.sql
 │   └── usuarios.sql
 │
 ├── conexao.php              # Conexão PDO com o banco de dados
-│
-└── .gitignore               # Arquivos ignorados pelo Git
+├── .gitignore               # Arquivos ignorados pelo Git
+├── package.json             # Configurações e dependências
+├── package-lock.json        # Controle das versões das dependências
+└── README.md                # Documentação do projeto
 ```
 
 ---
@@ -83,7 +87,7 @@ portfolio-angular/
 
 A primeira versão do projeto foi desenvolvida utilizando Angular, com páginas organizadas para apresentar informações pessoais, projetos e conhecimentos tecnológicos.
 
-### Páginas disponíveis
+### 📄 Páginas disponíveis
 
 | Página | Rota |
 |---|---|
@@ -101,7 +105,7 @@ A primeira versão do projeto foi desenvolvida utilizando Angular, com páginas 
 
 Na Aula 25, o portfólio foi recriado utilizando React com Vite, explorando uma nova abordagem para o desenvolvimento de interfaces modernas e componentes reutilizáveis.
 
-### Como executar
+### ▶️ Como executar
 
 **1. Acesse a pasta do projeto:**
 
@@ -162,12 +166,16 @@ sudo mariadb dwii_db < sql/usuarios.sql
 O repositório possui duas implementações de acesso ao Back-end:
 
 ### Node.js + Express
+
 Localizada na pasta `api-node/`, contém a implementação da API utilizando:
+
 - `server.js` — servidor da aplicação.
 - `db.js` — configuração de conexão com o MariaDB.
 
 ### PHP
+
 Localizada na pasta `api/`, contém endpoints legados:
+
 - `projetos.php` — endpoint relacionado aos projetos.
 - `tecnologias.php` — endpoint relacionado às tecnologias.
 
@@ -179,4 +187,98 @@ O arquivo `conexao.php` contém a configuração de conexão PDO utilizada pela 
 
 - Desenvolver um portfólio pessoal utilizando tecnologias modernas.
 - Aplicar conceitos de desenvolvimento Front-end.
-- Trabalhar com componentes e
+- Trabalhar com componentes e organização de aplicações.
+- Desenvolver e consumir APIs Back-end.
+- Integrar aplicações com bancos de dados relacionais.
+- Praticar a utilização de Git e GitHub para versionamento de código.
+- Conhecer diferentes tecnologias e ferramentas de desenvolvimento web.
+- Publicar o portfólio na internet utilizando o GitHub Pages.
+
+---
+
+## 🚀 Aula 29 — Portfólio publicado
+
+Nesta etapa do projeto, o portfólio foi preparado para publicação utilizando o **GitHub Pages**, permitindo que o site possa ser acessado pela internet por meio de um endereço público.
+
+### 🌎 Acesse o portfólio
+
+**Link do site:**
+
+https://SEU-USUARIO.github.io/2026-DWII-portfolio-angular/
+
+> Substitua `SEU-USUARIO` pelo seu nome de usuário do GitHub.
+
+### 📦 Como funciona a publicação
+
+Os arquivos do Front-end publicados ficam armazenados na pasta `docs/`, localizada na raiz deste repositório.
+
+O GitHub Pages utiliza essa pasta para disponibilizar o site na internet.
+
+O site publicado pode ser acessado mesmo quando o GitHub Codespaces está desligado. Entretanto, funcionalidades que dependem da API e do banco de dados executados no Codespace podem não funcionar enquanto o ambiente estiver desligado.
+
+### 🔄 Como publicar novamente após alterações
+
+Sempre que houver modificações no Front-end, é necessário gerar uma nova versão da publicação e atualizar os arquivos do repositório.
+
+No terminal, execute os comandos:
+
+**1. Acesse a pasta do React:**
+
+```bash
+cd portfolio-react
+```
+
+**2. Gere a nova versão para publicação:**
+
+```bash
+npm run publicar
+```
+
+**3. Volte para a raiz do repositório:**
+
+```bash
+cd ..
+```
+
+**4. Adicione os arquivos atualizados:**
+
+```bash
+git add docs portfolio-react
+```
+
+**5. Registre as alterações:**
+
+```bash
+git commit -m "Publica o Portfolio"
+```
+
+**6. Envie as alterações para o GitHub:**
+
+```bash
+git push
+```
+
+### ⚠️ Observações importantes
+
+- Antes de apresentar o site com todas as funcionalidades, abra o GitHub Codespaces.
+- Inicie o serviço MariaDB e a API Back-end.
+- Caso a API esteja sendo executada no Codespace, verifique se a porta correspondente está com a visibilidade adequada para acesso.
+- Com o Codespace desligado, o site estático continua disponível pelo GitHub Pages, mas não consegue acessar serviços que dependem do ambiente desligado.
+
+---
+
+## 📚 Considerações Finais
+
+O desenvolvimento deste projeto proporcionou a oportunidade de colocar em prática os conhecimentos adquiridos durante a disciplina de Desenvolvimento Web II.
+
+Ao longo das aulas, foram exploradas diferentes tecnologias, linguagens e ferramentas, passando pelo desenvolvimento de interfaces com Angular e React, implementação de APIs, integração com banco de dados e publicação de aplicações na internet.
+
+O projeto representa a evolução do aprendizado em desenvolvimento web, reunindo os conhecimentos técnicos adquiridos durante o ano letivo de 2026.
+
+---
+
+**Desenvolvido por Felipe Martins Machado Borges**
+
+**IFPR — Centro de Referência Ponta Grossa**
+
+**Desenvolvimento Web II — 2026**
