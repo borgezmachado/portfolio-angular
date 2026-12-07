@@ -15,7 +15,7 @@ O projeto consiste no desenvolvimento de um portfólio pessoal, integrando tecno
 | **Curso** | Técnico em Informática Integrado ao Ensino Médio |
 | **Turma** | 3º ano |
 | **Disciplina** | Desenvolvimento Web II |
-| **Professora** | Berssa |
+| **Professor** | Berssa |
 | **Ano letivo** | 2026 |
 
 ---
@@ -204,9 +204,8 @@ Nesta etapa do projeto, o portfólio foi preparado para publicação utilizando 
 
 **Link do site:**
 
-https://SEU-USUARIO.github.io/2026-DWII-portfolio-angular/
+https://borgezmachado.github.io/portfolio-angular/
 
-> Substitua `SEU-USUARIO` pelo seu nome de usuário do GitHub.
 
 ### 📦 Como funciona a publicação
 
